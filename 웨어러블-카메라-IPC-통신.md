@@ -1,1 +1,8 @@
-Welcome to the photofolio wiki!
+### 다른 Process 간 웨어러블로 부터 전달받은 영상 데이터를 통신하는 시퀸스 다이어그램
+
+# 설명 
+ - Client 는 Camera의 구분 없이 "AbstractCamera" 객체를 통하여 Camera Controll이 가능
+ - Camera의 기능 확장이 용이함. (Zoom, Focus 등)
+ - Camera의 모델 추가가 용이함.
+ 
+![](https://github.com/kimtaesu/photofolio/blob/master/screenshot/IPCStream.jpg)
