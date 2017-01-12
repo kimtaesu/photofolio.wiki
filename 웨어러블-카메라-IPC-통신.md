@@ -2,4 +2,6 @@
 
 # 설명 
  - Open -> Start Preview -> Stop Preview -> Close의 Cycle을 설명함.
+ - 다른 Process 간 통신하기 위해선 Shared Memory 를 활용해야함. 
+ - Shared Memory 의 ParcelFileDescriptor를 통하여 Read 할 수 있음.
 ![](https://github.com/kimtaesu/photofolio/blob/master/screenshot/IPCStream.jpg)
